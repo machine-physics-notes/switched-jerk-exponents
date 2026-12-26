@@ -1,0 +1,31 @@
+Part 1: hysteresis of the comparator beyond +-100 mV, parts as printed; 24 starts with |x|, |x'|, |x''| below 0.01 for each value, seed 20261225 and 6
+  +-90 mV: 24 starts: 24 on a closed orbit with 14 switches, 171.4 Hz (12 and 12 on its two mirror images)
+  +-110 mV: 24 starts: 24 do not close within 7200 switches | largest growth rate on the motion that does not close: +0.0119 +- 0.0002 per time unit by the tangent matrix, +0.0113 +- 0.0007 from two neighbouring orbits (119 per second)
+  +-112 mV: 24 starts: 24 on a closed orbit with 16 switches, 148.9 Hz (10 and 14 on its two mirror images)
+  +-115 mV: 24 starts: 24 on a closed orbit with 8 switches, 297.6 Hz (7 and 17 on its two mirror images)
+  +-120 mV: 24 starts: 24 on a closed orbit with 4 switches, 594.5 Hz (11 and 13 on its two mirror images)
+  +-125 mV: 24 starts: 24 on a closed orbit with 4 switches, 593.4 Hz (13 and 11 on its two mirror images)
+  +-140 mV: 24 starts: 24 on a closed orbit with 2 switches, 1180.7 Hz (11 and 13 on its two mirror images)
+  +-150 mV: 24 starts: 24 on a closed orbit with 2 switches, 1181.7 Hz (11 and 13 on its two mirror images)
+  +-175 mV: 24 starts: 24 on a closed orbit with 2 switches, 1184.7 Hz (14 and 10 on its two mirror images)
+  +-200 mV: 24 starts: 24 on a closed orbit with 2 switches, 1143.7 Hz
+  +-210 mV: 24 starts: 3 on a closed orbit with 2 switches, 1102.5 Hz, 2 on a closed orbit with 2 switches, 653.0 Hz, 19 leave
+  +-220 mV: 24 starts: 24 leave
+  +-230 mV: 24 starts: 24 leave
+  +-250 mV: 24 starts: 24 leave
+Part 2: ideal comparator, C1 lowered and C2 raised together; 40 starts with |x|, |x'|, |x''| below 0.01 for each circuit, seed 20261225 and 7
+  C1 x 0.955, C2 x 1.045, C3 x 1: 40 irregular | growth rates of the irregular ones between +0.0038 and +0.0042 per unit of R C1
+  C1 x 0.95, C2 x 1.05, C3 x 1: 26 run away, 14 12 flips (158.0 Hz)
+  C1 x 0.945, C2 x 1.055, C3 x 1: 32 run away, 8 irregular | growth rates of the irregular ones between +0.0105 and +0.0185 per unit of R C1
+  C1 x 0.94, C2 x 1.06, C3 x 1: 38 run away, 2 4 flips (476.6 Hz)
+  C1 x 0.95, C2 x 1.05, C3 x 0.95: 23 run away, 17 irregular | growth rates of the irregular ones between +0.0177 and +0.0194 per unit of R C1
+  C1 x 0.95, C2 x 1.05, C3 x 0.975: 28 run away, 12 irregular | growth rates of the irregular ones between +0.0193 and +0.0202 per unit of R C1
+  C1 x 0.95, C2 x 1.05, C3 x 1.025: 23 run away, 17 irregular | growth rates of the irregular ones between +0.0159 and +0.0172 per unit of R C1
+  C1 x 0.95, C2 x 1.05, C3 x 1.05: 34 run away, 5 8 flips (238.7 Hz), 1 8 flips (205.5 Hz)
+Part 3: three orbits that bench.py and fig5_parts.py leave open, followed for longer
+  a. x''' + 0.5 x'' + x' = x - sgn(x), hysteresis 0.04, from the ideal closed orbit (4 switches): closes after 32 switches when followed for 60000, period 131.895978, multipliers 1.00000, 0.96789, 0.00000 | by differences 0.96789, 0.00000
+  b. x''' + 0.6 x'' + x' = 1.2 x - sgn(x), delay 0.032, from the ideal closed orbit (4 switches): closes after 4 switches when followed for 60000, period 16.866195, multipliers 1.00000, 0.99594, 0.00004 | by differences 0.99594, 0.00004
+  c. the circuit with C3 x 0.97, start (0.001, 0.002, -0.001): closed orbit, 2 flips per period, 1274.0 Hz, when followed for 100000 flips
+asked for (from the referees' reports, fixed before the first run): Part 1: every start that closes does so with 8 switches at 297.6 Hz for +-115 mV, with 2 switches at 1181.7 Hz for +-150 mV and at 1143.7 Hz for +-200 mV (each within 0.5 Hz), with 4 switches for +-120 and +-125 mV, and at least one start closes for each of these; all starts leave for +-250 mV: True | every growth rate the same by the two methods within 0.01 or five standard errors | Part 2: with both capacitors off by 5% at least one start ends on a closed orbit with 12 flips at 158.0 Hz (within 0.5 Hz): True, and at least one runs away: True; with C3 at 95, 97.5 or 102.5% as well at least one start is irregular: True | Part 3: a closes after 32 switches with period 131.896 (within 0.001) and largest multiplier 0.968 (within 0.002), b closes after 4 switches with multiplier 0.996 (within 0.002), c closes with 2 flips at about 1.31 kHz (within 10 Hz): False | times settle() gave up waiting for a moment with no flip under way: 0 (asked for: 0)
+run time 2233 s on 4 processes
+ALL CHECKS HOLD: False

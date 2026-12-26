@@ -1,0 +1,93 @@
+Part 1: the edge.  u = x'' + (r + A) x' + (B / r) x obeys u' = r u - sgn(x); an orbit is lost once |u| > 1/r
+  A = 0.55, B = 2.84: r = 1.054744, 1/r = 0.948097 | closed orbit with 2 switches, period 7.649467 | u' - (r u - sgn x) on the orbit: at most 7.3e-09 | u at the switches: -0.915116, +0.915116 | room to 1/r: 0.032981 (3.5% of 1/r) | tanh(r T / 4) / r = 0.915116
+  A = 0.5,  B = 1: r = 0.601491, 1/r = 1.662536 | closed orbit with 4 switches, period 15.853061 | u' - (r u - sgn x) on the orbit: at most 9.1e-09 | u at the switches: -1.534463, +0.851736, -1.592845, +0.973858 | room to 1/r: 0.069691 (4.2% of 1/r)
+  A = 0.6,  B = 1.2: r = 0.657135, 1/r = 1.521757 | closed orbit with 4 switches, period 16.205879 | u' - (r u - sgn x) on the orbit: at most 1.3e-08 | u at the switches: -1.056645, +1.387882, -0.927670, +1.486321 | room to 1/r: 0.035436 (2.3% of 1/r)
+Part 2: switched on with nearly empty capacitors (starts drawn in a cube around the origin), ideal comparator, seed 20261225
+  A = 0.55, B = 2.84, cube of half width 0.01: 1000 starts: 17 on a closed orbit with 2 switches, period 7.6495, 983 leave | on the closed orbit of Part 1 or its mirror image: 17, leave: 983, anything else: 0
+  A = 0.55, B = 2.84, cube of half width 0.1: 1000 starts: 25 on a closed orbit with 2 switches, period 7.6495, 975 leave | on the closed orbit of Part 1 or its mirror image: 25, leave: 975, anything else: 0
+  A = 0.5,  B = 1, cube of half width 0.01: 200 starts: 200 on a closed orbit with 4 switches, period 15.8531 (101 and 99 on its two mirror images) | on the closed orbit of Part 1 or its mirror image: 200, leave: 0, anything else: 0
+  A = 0.5,  B = 1, cube of half width 0.1: 200 starts: 200 on a closed orbit with 4 switches, period 15.8531 (100 and 100 on its two mirror images) | on the closed orbit of Part 1 or its mirror image: 200, leave: 0, anything else: 0
+  A = 0.6,  B = 1.2, cube of half width 0.01: 200 starts: 200 on a closed orbit with 4 switches, period 16.2059 (95 and 105 on its two mirror images) | on the closed orbit of Part 1 or its mirror image: 200, leave: 0, anything else: 0
+  A = 0.6,  B = 1.2, cube of half width 0.1: 200 starts: 200 on a closed orbit with 4 switches, period 16.2059 (111 and 89 on its two mirror images) | on the closed orbit of Part 1 or its mirror image: 200, leave: 0, anything else: 0
+Part 3: a comparator that is late (delay d) or has hysteresis (flips at -e and +e); the closed orbit followed from the ideal one
+  A = 0.55, B = 2.84, delay:
+    0.001: closes after 2 switches, period 7.745233, multipliers 1.00000, 0.27778, 0.05085 | by differences 0.27778, 0.05085
+    0.002: closes after 2 switches, period 7.879459, multipliers 1.00000, 0.14682, 0.08935 | by differences 0.14682, 0.08935
+    0.003: the orbit leaves; larger values not tried
+  A = 0.55, B = 2.84, hysteresis:
+    0.0002: closes after 2 switches, period 7.699757, multipliers 1.00000, 0.38176, 0.03793 | by differences 0.38176, 0.03793
+    0.0005: closes after 2 switches, period 7.791436, multipliers 1.00000, 0.18779, 0.07332 | by differences 0.18779, 0.07332
+    0.001: the orbit leaves; larger values not tried
+  A = 0.5,  B = 1, delay:
+    0.001: closes after 4 switches, period 15.918404, multipliers 1.00000, 0.78259, 0.00045 | by differences 0.78259, 0.00045
+    0.002: closes after 4 switches, period 15.973708, multipliers 1.00000, 0.66859, 0.00051 | by differences 0.66859, 0.00051
+    0.005: closes after 4 switches, period 16.113331, multipliers 1.00000, 0.36973, 0.00086 | by differences 0.36973, 0.00086
+    0.01: closes after 4 switches, period 16.308792, multipliers 1.00000, 0.01695, 0.01695 | by differences 0.01695, 0.01695
+    0.02: closes after 4 switches, period 16.653040, multipliers 1.00000, 0.36717, 0.00066 | by differences 0.36717, 0.00066
+    0.03: closes after 4 switches, period 16.993881, multipliers 1.00000, 0.28071, 0.00072 | by differences 0.28071, 0.00072
+    0.05: closes after 4 switches, period 19.325521, multipliers 1.00000, 0.42929, 0.00015 | by differences 0.42929, 0.00015
+    0.06: closes after 4 switches, period 21.350518, multipliers 1.00000, 0.72609, 0.00003 | by differences 0.72609, 0.00003
+    0.062: closes after 4 switches, period 23.484469, multipliers 1.00000, 0.06465, 0.00012 | by differences 0.06465, 0.00012
+    0.064: the orbit leaves; larger values not tried
+  A = 0.5,  B = 1, hysteresis:
+    0.001: closes after 4 switches, period 15.917313, multipliers 1.00000, 0.76493, 0.00046 | by differences 0.76493, 0.00046
+    0.002: closes after 4 switches, period 15.967397, multipliers 1.00000, 0.63861, 0.00053 | by differences 0.63861, 0.00053
+    0.005: closes after 4 switches, period 16.080532, multipliers 1.00000, 0.31913, 0.00101 | by differences 0.31913, 0.00101
+    0.01: closes after 4 switches, period 16.209726, multipliers 1.00000, 0.07851, 0.00385 | by differences 0.07851, 0.00385
+    0.02: closes after 4 switches, period 16.357689, multipliers 1.00000, 0.67191, 0.00042 | by differences 0.67191, 0.00042
+    0.025: closes after 4 switches, period 16.397747, multipliers 1.00000, 0.93158, 0.00030 | by differences 0.93158, 0.00030
+    0.03: closes after 8 switches, period 32.883660, multipliers 1.00000, 0.31565, 0.00000 | by differences 0.31565, 0.00000
+    0.035: closes after 8 switches, period 32.947570, multipliers 1.00000, 0.55398, 0.00000 | by differences 0.55398, 0.00000
+    0.04: does not close (up to 32 switches per period, 7200 switches): largest growth rate +0.0000 +- 0.0000 over 20000 switches (0 passages came before the flip of the passage before) | two neighbouring orbits +0.0001 +- 0.0002
+    0.045: does not close (up to 32 switches per period, 7200 switches): largest growth rate +0.0265 +- 0.0003 over 20000 switches (0 passages came before the flip of the passage before) | two neighbouring orbits +0.0255 +- 0.0005
+    0.05: does not close (up to 32 switches per period, 7200 switches): largest growth rate +0.0371 +- 0.0004 over 20000 switches (0 passages came before the flip of the passage before) | two neighbouring orbits +0.0365 +- 0.0008
+    0.06: does not close (up to 32 switches per period, 7200 switches): largest growth rate +0.0365 +- 0.0005 over 20000 switches (0 passages came before the flip of the passage before) | two neighbouring orbits +0.0358 +- 0.0009
+    0.08: does not close (up to 32 switches per period, 7200 switches): largest growth rate +0.0507 +- 0.0003 over 20000 switches (0 passages came before the flip of the passage before) | two neighbouring orbits +0.0509 +- 0.0011
+    0.1: does not close (up to 32 switches per period, 7200 switches): largest growth rate +0.0449 +- 0.0004 over 20000 switches (0 passages came before the flip of the passage before) | two neighbouring orbits +0.0446 +- 0.0008
+  A = 0.6,  B = 1.2, delay:
+    0.001: closes after 4 switches, period 16.233923, multipliers 1.00000, 0.43087, 0.00014 | by differences 0.43087, 0.00014
+    0.002: closes after 4 switches, period 16.261575, multipliers 1.00000, 0.46695, 0.00012 | by differences 0.46695, 0.00012
+    0.005: closes after 4 switches, period 16.342175, multipliers 1.00000, 0.56185, 0.00010 | by differences 0.56185, 0.00010
+    0.01: closes after 4 switches, period 16.468396, multipliers 1.00000, 0.68062, 0.00008 | by differences 0.68062, 0.00008
+    0.015: closes after 4 switches, period 16.583512, multipliers 1.00000, 0.76130, 0.00006 | by differences 0.76130, 0.00006
+    0.02: closes after 4 switches, period 16.685761, multipliers 1.00000, 0.82009, 0.00005 | by differences 0.82009, 0.00005
+    0.025: closes after 4 switches, period 16.772958, multipliers 1.00000, 0.87694, 0.00005 | by differences 0.87694, 0.00005
+    0.03: closes after 4 switches, period 16.843133, multipliers 1.00000, 0.95430, 0.00004 | by differences 0.95430, 0.00004
+    0.031: closes after 4 switches, period 16.855023, multipliers 1.00000, 0.97419, 0.00004 | by differences 0.97419, 0.00004
+    0.032: does not close (up to 32 switches per period, 7200 switches): largest growth rate +0.0001 +- 0.0001 over 20000 switches (0 passages came before the flip of the passage before) | two neighbouring orbits +0.0002 +- 0.0003
+    0.033: closes after 8 switches, period 33.768538, multipliers 1.00000, 0.92145, 0.00000 | by differences 0.92145, 0.00000
+    0.035: closes after 8 switches, period 33.845968, multipliers 1.00000, 0.70733, 0.00000 | by differences 0.70733, 0.00000
+    0.04: closes after 8 switches, period 34.034207, multipliers 1.00000, 0.00079, 0.00000 | by differences 0.00079, 0.00000
+    0.05: does not close (up to 32 switches per period, 7200 switches): largest growth rate +0.0212 +- 0.0003 over 20000 switches (0 passages came before the flip of the passage before) | two neighbouring orbits +0.0225 +- 0.0005
+    0.1: does not close (up to 32 switches per period, 7200 switches): largest growth rate +0.0490 +- 0.0007 over 20000 switches (0 passages came before the flip of the passage before) | two neighbouring orbits +0.0467 +- 0.0019
+  A = 0.6,  B = 1.2, hysteresis:
+    0.001: closes after 4 switches, period 16.219136, multipliers 1.00000, 0.44338, 0.00013 | by differences 0.44338, 0.00013
+    0.002: closes after 4 switches, period 16.230858, multipliers 1.00000, 0.49378, 0.00012 | by differences 0.49378, 0.00012
+    0.005: closes after 4 switches, period 16.257760, multipliers 1.00000, 0.64379, 0.00009 | by differences 0.64379, 0.00009
+    0.01: closes after 4 switches, period 16.280802, multipliers 1.00000, 0.89544, 0.00006 | by differences 0.89544, 0.00006
+    0.015: closes after 8 switches, period 32.610262, multipliers 1.00000, 0.44910, 0.00000 | by differences 0.44910, 0.00000
+    0.02: closes after 8 switches, period 32.627485, multipliers 1.00000, 0.45857, 0.00000 | by differences 0.45857, 0.00000
+    0.025: closes after 16 switches, period 65.226673, multipliers 1.00000, 0.61682, 0.00000 | by differences 0.61682, 0.00000
+    0.03: does not close (up to 32 switches per period, 7200 switches): largest growth rate +0.0214 +- 0.0002 over 20000 switches (0 passages came before the flip of the passage before) | two neighbouring orbits +0.0219 +- 0.0003
+    0.04: does not close (up to 32 switches per period, 7200 switches): largest growth rate +0.0240 +- 0.0003 over 20000 switches (0 passages came before the flip of the passage before) | two neighbouring orbits +0.0251 +- 0.0006
+    0.05: closes after 16 switches, period 65.223253, multipliers 1.00000, 0.49186, 0.00000 | by differences 0.49186, 0.00000
+  asked for: the numbers of switches that the note gives (2 for the first system at delays 0.001 and 0.002; 4 for the second up to a delay of 0.05 and a hysteresis of 0.02; 4 for the third up to a delay of 0.03 and a hysteresis of 0.01): not met at none | the first system leaves by a delay of 0.005 and by a hysteresis of 0.001: True | every closed orbit: multipliers 1 and two below 1, the same from the tangent matrix and by differences | every orbit that does not close: the same rate by two methods within 0.01 or five standard errors
+Part 4: switched on with a comparator that is not ideal (starts in the cube of half width 0.01 around the origin, output on the side of x), seed 20261225 and 4
+  A = 0.55, B = 2.84, delay 0.001: 1000 starts: 1000 leave
+  A = 0.55, B = 2.84, delay 0.002: 1000 starts: 1000 leave
+  A = 0.5,  B = 1, delay 0.02: 40 starts: 40 on a closed orbit with 4 switches, period 16.6530 (19 and 21 on its two mirror images)
+  A = 0.5,  B = 1, delay 0.05: 40 starts: 40 on a closed orbit with 4 switches, period 19.3255 (16 and 24 on its two mirror images)
+  A = 0.5,  B = 1, delay 0.1: 200 starts: 20 on a closed orbit with 8 switches, period 35.3473 (13 and 7 on its two mirror images), 180 leave
+  A = 0.5,  B = 1, hysteresis 0.02: 40 starts: 40 on a closed orbit with 4 switches, period 16.3577 (19 and 21 on its two mirror images)
+  A = 0.5,  B = 1, hysteresis 0.05: 40 starts: 40 do not close within 7200 switches
+  A = 0.6,  B = 1.2, delay 0.02: 40 starts: 40 on a closed orbit with 4 switches, period 16.6858 (22 and 18 on its two mirror images)
+  A = 0.6,  B = 1.2, delay 0.03: 40 starts: 40 on a closed orbit with 4 switches, period 16.8431 (22 and 18 on its two mirror images)
+  A = 0.6,  B = 1.2, delay 0.05: 40 starts: 29 do not close within 7200 switches, 11 leave
+  A = 0.6,  B = 1.2, delay 0.1: 40 starts: 34 do not close within 7200 switches, 6 leave
+  A = 0.6,  B = 1.2, hysteresis 0.01: 40 starts: 40 on a closed orbit with 4 switches, period 16.2808 (16 and 24 on its two mirror images)
+  A = 0.6,  B = 1.2, hysteresis 0.02: 40 starts: 40 on a closed orbit with 8 switches, period 32.6275 (16 and 24 on its two mirror images)
+  A = 0.6,  B = 1.2, hysteresis 0.03: 40 starts: 40 do not close within 7200 switches
+  A = 0.6,  B = 1.2, hysteresis 0.05: 40 starts: 40 leave
+times settle() gave up waiting for a moment with no flip under way: 0 (asked for: 0)
+run time 1641 s on 3 processes
+ALL CHECKS HOLD: True

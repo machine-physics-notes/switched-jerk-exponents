@@ -1,0 +1,32 @@
+Part 1: unequal levels of the comparator, 1 + a and -(1 - a) volts; starts with |x|, |x'|, |x''| below 0.01, seed 20261225 and 5
+  a = 0.0: 24 starts: 24 on a closed orbit with 4 switches, 621.6 Hz (12 and 12 on its two mirror images)
+  a = 0.001: 24 starts: 14 on a closed orbit with 4 switches, 626.8 Hz (14 and 0 on its two mirror images), 10 on a closed orbit with 4 switches, 616.7 Hz (0 and 10 on its two mirror images)
+  a = 0.002: 24 starts: 13 on a closed orbit with 2 switches, 1262.8 Hz (13 and 0 on its two mirror images), 11 on a closed orbit with 4 switches, 611.7 Hz (0 and 11 on its two mirror images)
+  a = 0.005: 24 starts: 13 on a closed orbit with 2 switches, 1281.8 Hz (13 and 0 on its two mirror images), 11 on a closed orbit with 4 switches, 595.0 Hz (0 and 11 on its two mirror images)
+  a = 0.01: 24 starts: 17 on a closed orbit with 2 switches, 1313.1 Hz (17 and 0 on its two mirror images), 7 on a closed orbit with 4 switches, 565.6 Hz (0 and 7 on its two mirror images)
+  a = 0.02: 24 starts: 10 on a closed orbit with 2 switches, 1374.1 Hz (10 and 0 on its two mirror images), 8 on a closed orbit with 8 switches, 266.8 Hz (0 and 8 on its two mirror images), 6 leave
+  a = 0.03: 24 starts: 8 on a closed orbit with 4 switches, 519.9 Hz (0 and 8 on its two mirror images), 5 on a closed orbit with 2 switches, 1440.3 Hz (5 and 0 on its two mirror images), 11 leave
+  a = 0.05: 24 starts: 24 leave
+Part 2: a late comparator; starts with |x|, |x'|, |x''| below 0.01, seed 20261225 and 5
+  0.5 microseconds: 24 starts: 24 on a closed orbit with 4 switches, 613.0 Hz (12 and 12 on its two mirror images)
+  1.0 microseconds: 24 starts: 24 on a closed orbit with 4 switches, 606.0 Hz (10 and 14 on its two mirror images)
+  2.0 microseconds: 24 starts: 24 on a closed orbit with 4 switches, 593.8 Hz (13 and 11 on its two mirror images)
+  5.0 microseconds: 24 starts: 24 on a closed orbit with 4 switches, 509.6 Hz (15 and 9 on its two mirror images)
+  6.0 microseconds: 24 starts: 24 on a closed orbit with 4 switches, 443.6 Hz (11 and 13 on its two mirror images)
+  7.0 microseconds: 24 starts: 24 leave
+  8.0 microseconds: 24 starts: 24 leave
+  10.0 microseconds: 200 starts: 19 on a closed orbit with 32 switches, 70.0 Hz (8 and 11 on its two mirror images), 181 leave
+Part 3: hysteresis; starts with |x|, |x'|, |x''| below 0.01, seed 20261225 and 5
+  +-5 mV: 24 starts: 24 on a closed orbit with 4 switches, 614.4 Hz (12 and 12 on its two mirror images)
+  +-10 mV: 24 starts: 24 on a closed orbit with 4 switches, 609.9 Hz (11 and 13 on its two mirror images)
+  +-20 mV: 24 starts: 24 on a closed orbit with 4 switches, 604.9 Hz (10 and 14 on its two mirror images)
+  +-30 mV: 24 starts: 24 on a closed orbit with 8 switches, 300.9 Hz (15 and 9 on its two mirror images)
+  +-40 mV: 24 starts: 24 do not close within 7200 switches | largest growth rate on the motion that does not close: +0.0108 +- 0.0002 per time unit by the tangent matrix, +0.0113 +- 0.0004 from two neighbouring orbits (108 per second)
+  +-45 mV: 24 starts: 24 on a closed orbit with 12 switches, 199.7 Hz (14 and 10 on its two mirror images)
+  +-50 mV: 24 starts: 24 do not close within 7200 switches | largest growth rate on the motion that does not close: +0.0416 +- 0.0003 per time unit by the tangent matrix, +0.0419 +- 0.0007 from two neighbouring orbits (416 per second)
+  +-60 mV: 24 starts: 24 do not close within 7200 switches | largest growth rate on the motion that does not close: +0.0423 +- 0.0005 per time unit by the tangent matrix, +0.0428 +- 0.0006 from two neighbouring orbits (423 per second)
+  +-80 mV: 24 starts: 24 do not close within 7200 switches | largest growth rate on the motion that does not close: +0.0452 +- 0.0007 per time unit by the tangent matrix, +0.0467 +- 0.0012 from two neighbouring orbits (452 per second)
+  +-100 mV: 24 starts: 24 do not close within 7200 switches | largest growth rate on the motion that does not close: +0.0421 +- 0.0003 per time unit by the tangent matrix, +0.0427 +- 0.0009 from two neighbouring orbits (421 per second)
+asked for: with equal levels, no delay and no hysteresis every start ends on the closed orbit with 4 flips at 621.6 Hz: True, both mirror images met: True | every growth rate the same by the two methods within 0.01 or five standard errors | times settle() gave up waiting for a moment with no flip under way: 0 (asked for: 0)
+run time 1012 s on 2 processes
+ALL CHECKS HOLD: True

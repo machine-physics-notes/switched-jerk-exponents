@@ -1,0 +1,177 @@
+Part 1: one capacitor multiplied by a factor, the other two as printed; start (0.001, 0.002, -0.001)
+  C1 x 0.80: the voltages run away (after 11 flips)
+  C1 x 0.81: the voltages run away (after 11 flips)
+  C1 x 0.82: the voltages run away (after 17 flips)
+  C1 x 0.83: the voltages run away (after 12 flips)
+  C1 x 0.84: the voltages run away (after 16 flips)
+  C1 x 0.85: the voltages run away (after 14 flips)
+  C1 x 0.86: the voltages run away (after 10 flips)
+  C1 x 0.87: the voltages run away (after 10 flips)
+  C1 x 0.88: the voltages run away (after 10 flips)
+  C1 x 0.89: the voltages run away (after 10 flips)
+  C1 x 0.90: the voltages run away (after 10 flips)
+  C1 x 0.91: irregular for 12000 flips, largest growth rate +0.0096 +- 0.0003 per unit of R C1
+  C1 x 0.92: closed orbit, 8 flips per period, 256.8 Hz
+  C1 x 0.93: closed orbit, 8 flips per period, 268.9 Hz
+  C1 x 0.94: closed orbit, 4 flips per period, 554.5 Hz
+  C1 x 0.95: closed orbit, 4 flips per period, 575.8 Hz
+  C1 x 0.96: closed orbit, 4 flips per period, 590.7 Hz
+  C1 x 0.97: closed orbit, 4 flips per period, 600.0 Hz
+  C1 x 0.98: closed orbit, 4 flips per period, 607.4 Hz
+  C1 x 0.99: closed orbit, 4 flips per period, 614.2 Hz
+  C1 x 1.00: closed orbit, 4 flips per period, 621.6 Hz
+  C1 x 1.01: closed orbit, 2 flips per period, 1259.3 Hz
+  C1 x 1.02: closed orbit, 2 flips per period, 1268.8 Hz
+  C1 x 1.03: closed orbit, 2 flips per period, 1278.5 Hz
+  C1 x 1.04: closed orbit, 2 flips per period, 1288.2 Hz
+  C1 x 1.05: closed orbit, 2 flips per period, 1297.9 Hz
+  C1 x 1.06: closed orbit, 2 flips per period, 1307.6 Hz
+  C1 x 1.07: closed orbit, 2 flips per period, 1317.1 Hz
+  C1 x 1.08: closed orbit, 2 flips per period, 1326.5 Hz
+  C1 x 1.09: closed orbit, 2 flips per period, 1335.6 Hz
+  C1 x 1.10: closed orbit, 2 flips per period, 1344.4 Hz
+  C1 x 1.11: closed orbit, 2 flips per period, 1352.9 Hz
+  C1 x 1.12: closed orbit, 2 flips per period, 1361.0 Hz
+  C1 x 1.13: closed orbit, 2 flips per period, 1368.9 Hz
+  C1 x 1.14: closed orbit, 2 flips per period, 1376.4 Hz
+  C1 x 1.15: closed orbit, 2 flips per period, 1383.6 Hz
+  C1 x 1.16: closed orbit, 2 flips per period, 1390.5 Hz
+  C1 x 1.17: closed orbit, 2 flips per period, 1397.1 Hz
+  C1 x 1.18: closed orbit, 2 flips per period, 1403.4 Hz
+  C1 x 1.19: closed orbit, 2 flips per period, 1409.4 Hz
+  C1 x 1.20: closed orbit, 2 flips per period, 1415.2 Hz
+  C1 in short: 0.80 to 0.90: run away; 0.91: irregular; 0.92 to 0.93: 8 flips; 0.94 to 1.00: 4 flips; 1.01 to 1.20: 2 flips
+  C2 x 0.80: closed orbit, 2 flips per period, 1582.8 Hz
+  C2 x 0.81: closed orbit, 2 flips per period, 1564.6 Hz
+  C2 x 0.82: closed orbit, 2 flips per period, 1546.6 Hz
+  C2 x 0.83: closed orbit, 2 flips per period, 1528.7 Hz
+  C2 x 0.84: closed orbit, 2 flips per period, 1510.9 Hz
+  C2 x 0.85: closed orbit, 2 flips per period, 1493.2 Hz
+  C2 x 0.86: closed orbit, 2 flips per period, 1475.7 Hz
+  C2 x 0.87: closed orbit, 2 flips per period, 1458.2 Hz
+  C2 x 0.88: closed orbit, 2 flips per period, 1440.9 Hz
+  C2 x 0.89: closed orbit, 2 flips per period, 1423.8 Hz
+  C2 x 0.90: closed orbit, 2 flips per period, 1406.7 Hz
+  C2 x 0.91: closed orbit, 2 flips per period, 1389.9 Hz
+  C2 x 0.92: closed orbit, 2 flips per period, 1373.2 Hz
+  C2 x 0.93: closed orbit, 2 flips per period, 1356.7 Hz
+  C2 x 0.94: closed orbit, 2 flips per period, 1340.5 Hz
+  C2 x 0.95: closed orbit, 2 flips per period, 1324.6 Hz
+  C2 x 0.96: closed orbit, 2 flips per period, 1309.0 Hz
+  C2 x 0.97: closed orbit, 2 flips per period, 1293.7 Hz
+  C2 x 0.98: closed orbit, 2 flips per period, 1278.7 Hz
+  C2 x 0.99: closed orbit, 2 flips per period, 1264.2 Hz
+  C2 x 1.00: closed orbit, 4 flips per period, 621.6 Hz
+  C2 x 1.01: closed orbit, 4 flips per period, 612.0 Hz
+  C2 x 1.02: closed orbit, 4 flips per period, 603.0 Hz
+  C2 x 1.03: closed orbit, 4 flips per period, 594.0 Hz
+  C2 x 1.04: closed orbit, 4 flips per period, 584.2 Hz
+  C2 x 1.05: closed orbit, 4 flips per period, 572.5 Hz
+  C2 x 1.06: closed orbit, 4 flips per period, 556.7 Hz
+  C2 x 1.07: closed orbit, 4 flips per period, 539.3 Hz
+  C2 x 1.08: closed orbit, 4 flips per period, 525.2 Hz
+  C2 x 1.09: closed orbit, 8 flips per period, 255.8 Hz
+  C2 x 1.10: closed orbit, 16 flips per period, 122.2 Hz
+  C2 x 1.11: the voltages run away (after 10 flips)
+  C2 x 1.12: the voltages run away (after 10 flips)
+  C2 x 1.13: the voltages run away (after 10 flips)
+  C2 x 1.14: the voltages run away (after 10 flips)
+  C2 x 1.15: the voltages run away (after 10 flips)
+  C2 x 1.16: the voltages run away (after 14 flips)
+  C2 x 1.17: the voltages run away (after 14 flips)
+  C2 x 1.18: the voltages run away (after 16 flips)
+  C2 x 1.19: the voltages run away (after 12 flips)
+  C2 x 1.20: the voltages run away (after 12 flips)
+  C2 in short: 0.80 to 0.99: 2 flips; 1.00 to 1.08: 4 flips; 1.09: 8 flips; 1.10: 16 flips; 1.11 to 1.20: run away
+  C3 x 0.80: closed orbit, 2 flips per period, 1452.4 Hz
+  C3 x 0.81: closed orbit, 2 flips per period, 1439.4 Hz
+  C3 x 0.82: closed orbit, 2 flips per period, 1426.8 Hz
+  C3 x 0.83: closed orbit, 2 flips per period, 1414.6 Hz
+  C3 x 0.84: closed orbit, 2 flips per period, 1402.7 Hz
+  C3 x 0.85: closed orbit, 2 flips per period, 1391.1 Hz
+  C3 x 0.86: closed orbit, 2 flips per period, 1379.8 Hz
+  C3 x 0.87: closed orbit, 2 flips per period, 1368.8 Hz
+  C3 x 0.88: closed orbit, 2 flips per period, 1358.1 Hz
+  C3 x 0.89: closed orbit, 2 flips per period, 1347.8 Hz
+  C3 x 0.90: closed orbit, 2 flips per period, 1337.7 Hz
+  C3 x 0.91: closed orbit, 2 flips per period, 1327.8 Hz
+  C3 x 0.92: closed orbit, 2 flips per period, 1318.3 Hz
+  C3 x 0.93: closed orbit, 2 flips per period, 1308.9 Hz
+  C3 x 0.94: closed orbit, 2 flips per period, 1299.9 Hz
+  C3 x 0.95: closed orbit, 2 flips per period, 1291.0 Hz
+  C3 x 0.96: closed orbit, 2 flips per period, 1282.4 Hz
+  C3 x 0.97: not closed to the tolerance after 12000 flips, largest growth rate +0.0000 +- 0.0000: slow settling or a long period
+  C3 x 0.98: closed orbit, 4 flips per period, 631.0 Hz
+  C3 x 0.99: closed orbit, 4 flips per period, 626.1 Hz
+  C3 x 1.00: closed orbit, 4 flips per period, 621.6 Hz
+  C3 x 1.01: closed orbit, 4 flips per period, 617.4 Hz
+  C3 x 1.02: closed orbit, 4 flips per period, 613.5 Hz
+  C3 x 1.03: closed orbit, 4 flips per period, 609.6 Hz
+  C3 x 1.04: closed orbit, 4 flips per period, 605.9 Hz
+  C3 x 1.05: closed orbit, 4 flips per period, 602.4 Hz
+  C3 x 1.06: closed orbit, 4 flips per period, 598.9 Hz
+  C3 x 1.07: closed orbit, 4 flips per period, 595.5 Hz
+  C3 x 1.08: closed orbit, 4 flips per period, 592.2 Hz
+  C3 x 1.09: closed orbit, 4 flips per period, 589.0 Hz
+  C3 x 1.10: closed orbit, 4 flips per period, 585.9 Hz
+  C3 x 1.11: closed orbit, 4 flips per period, 582.9 Hz
+  C3 x 1.12: closed orbit, 4 flips per period, 579.9 Hz
+  C3 x 1.13: closed orbit, 4 flips per period, 576.9 Hz
+  C3 x 1.14: closed orbit, 4 flips per period, 574.1 Hz
+  C3 x 1.15: closed orbit, 4 flips per period, 571.3 Hz
+  C3 x 1.16: closed orbit, 4 flips per period, 568.6 Hz
+  C3 x 1.17: closed orbit, 4 flips per period, 565.9 Hz
+  C3 x 1.18: closed orbit, 4 flips per period, 563.2 Hz
+  C3 x 1.19: closed orbit, 4 flips per period, 560.7 Hz
+  C3 x 1.20: closed orbit, 4 flips per period, 558.1 Hz
+  C3 in short: 0.80 to 0.96: 2 flips; 0.97: unsettled; 0.98 to 1.20: 4 flips
+Part 2: more than one capacitor off; start (0.001, 0.002, -0.001)
+  C1 lowered and C2 raised by the same fraction, C3 as printed:
+    0.5%: closed orbit, 4 flips per period, 613.1 Hz
+    1.0%: closed orbit, 4 flips per period, 605.2 Hz
+    1.5%: closed orbit, 4 flips per period, 596.9 Hz
+    2.0%: closed orbit, 4 flips per period, 587.5 Hz
+    2.5%: closed orbit, 4 flips per period, 574.6 Hz
+    3.0%: closed orbit, 4 flips per period, 555.7 Hz
+    3.5%: closed orbit, 4 flips per period, 538.3 Hz
+    4.0%: closed orbit, 8 flips per period, 261.7 Hz
+    4.5%: irregular for 12000 flips, largest growth rate +0.0038 +- 0.0003 per unit of R C1
+    5.0%: the voltages run away (after 10 flips)
+    5.5%: the voltages run away (after 10 flips)
+    6.0%: the voltages run away (after 10 flips)
+  C1 raised and C2 lowered by the same fraction, C3 as printed:
+    0.5%: closed orbit, 2 flips per period, 1261.7 Hz
+    1.0%: closed orbit, 2 flips per period, 1273.7 Hz
+    1.5%: closed orbit, 2 flips per period, 1285.9 Hz
+    2.0%: closed orbit, 2 flips per period, 1298.3 Hz
+    2.5%: closed orbit, 2 flips per period, 1310.9 Hz
+    3.0%: closed orbit, 2 flips per period, 1323.5 Hz
+    3.5%: closed orbit, 2 flips per period, 1336.1 Hz
+    4.0%: closed orbit, 2 flips per period, 1348.8 Hz
+    4.5%: closed orbit, 2 flips per period, 1361.3 Hz
+    5.0%: closed orbit, 2 flips per period, 1373.8 Hz
+    5.5%: closed orbit, 2 flips per period, 1386.2 Hz
+    6.0%: closed orbit, 2 flips per period, 1398.4 Hz
+  every combination of 95%, 97.5%, 100%, 102.5%, 105% for C1, C2 and C3 (125 circuits): 59 4 flips, 56 2 flips, 5 8 flips, 5 run away
+    C1 x 0.95, C2 x 1.025, C3 x 1.0: closed orbit, 8 flips per period, 265.5 Hz
+    C1 x 0.95, C2 x 1.025, C3 x 1.025: closed orbit, 8 flips per period, 259.6 Hz
+    C1 x 0.95, C2 x 1.025, C3 x 1.05: closed orbit, 8 flips per period, 253.3 Hz
+    C1 x 0.95, C2 x 1.05, C3 x 0.95: the voltages run away (after 10 flips)
+    C1 x 0.95, C2 x 1.05, C3 x 0.975: the voltages run away (after 10 flips)
+    C1 x 0.95, C2 x 1.05, C3 x 1.0: the voltages run away (after 10 flips)
+    C1 x 0.95, C2 x 1.05, C3 x 1.025: the voltages run away (after 10 flips)
+    C1 x 0.95, C2 x 1.05, C3 x 1.05: the voltages run away (after 10 flips)
+    C1 x 0.975, C2 x 1.05, C3 x 1.025: closed orbit, 8 flips per period, 260.2 Hz
+    C1 x 0.975, C2 x 1.05, C3 x 1.05: closed orbit, 8 flips per period, 255.1 Hz
+Part 3: twenty starts drawn with |x|, |x'|, |x''| below 0.01, seed 20261225
+  C1 x 0.93: 20 8 flips (269 Hz)
+  C1 x 0.92: 20 8 flips (257 Hz)
+  C1 x 0.91: 10 irregular, 10 run away | growth rates of the irregular ones between +0.0088 and +0.0102
+  C1 x 0.905: 13 run away, 5 8 flips (251 Hz), 2 4 flips (433 Hz)
+  C1 x 0.9: 20 run away
+  C2 x 1.09: 20 8 flips (256 Hz)
+  C2 x 1.1: 20 16 flips (122 Hz)
+  C2 x 1.11: 20 run away
+asked for: Part 1: at the printed values a closed orbit with 4 flips per period at 621.6 Hz, in all three lists; C1 x 0.80 and C2 x 1.20 run away; C1 x 1.20, C2 x 0.80 and C3 x 0.80 give 2 flips; no value of C3 runs away | Part 2: C1 lowered and C2 raised by 6% runs away; C1 raised and C2 lowered by 2% or more gives 2 flips; the middle of the 125 circuits is the printed one
+run time 749 s on 2 processes
+ALL CHECKS HOLD: True

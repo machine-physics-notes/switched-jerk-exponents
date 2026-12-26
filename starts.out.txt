@@ -1,0 +1,8 @@
+Part 1: random starts around the cycle, seed 20261225
+  A = 0.55, G = 2.84x - sgn(x): cycle with 2 switches per period, period 7.649467; box half widths 0.594, 0.601, 0.585; 20000 starts: 19652 escape, 348 end on this cycle, 0 other | followed for 6000 switches because not settled after 700: 0 (of these 0 escaped later) | the orbit is its own mirror image
+  A = 0.5,  G = x - sgn(x): cycle with 4 switches per period, period 15.853061; box half widths 1.802, 1.419, 1.230; 1500 starts: 949 escape, 551 end on this cycle, 0 other | followed for 6000 switches because not settled after 700: 5 (of these 0 escaped later) | 259 end on the orbit and 292 on its mirror image (0 not told apart)
+  A = 0.6,  G = 1.2x - sgn(x): cycle with 4 switches per period, period 16.205879; box half widths 1.503, 1.245, 1.078; 1500 starts: 978 escape, 522 end on this cycle, 0 other | followed for 6000 switches because not settled after 700: 0 (of these 0 escaped later) | 275 end on the orbit and 247 on its mirror image (0 not told apart)
+Part 2: a member of the family that is chaotic when followed exactly
+  x''' + 0.65 x'' + x' = 2.5 x - sgn(x), start (-0.2681, 0.2592, 0.1035): rates with the jump +0.1321 +- 0.0003, -0.0000, -0.7821 | two exact orbits +0.1344 +- 0.0012 | largest eigenvalue of the linear part 0.9711
+asked for: Part 1: no start does anything but escape or end on the closed orbit (or its mirror image; both are met where they differ) | Part 2: a largest rate above 0.05, the same within 0.02 from two exact orbits
+ALL CHECKS HOLD: True

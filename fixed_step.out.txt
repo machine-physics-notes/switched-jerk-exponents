@@ -1,0 +1,18 @@
+Fixed-step fourth-order Runge-Kutta, two orbits 1e-8 apart
+Part 1: A = 0.55, G = 2.84x - sgn(x), start (0.03, -0.33, -0.3); largest eigenvalue of the linear part 1.054744, printed exponent 1.055
+  h = 0.05: |x| passes 100 after step 670 (t = 33.5) | growth rate of the distance +1.0515 over 669 steps | steps after which the two orbits were on different sides: 0
+  h = 0.02: |x| passes 100 after step 1448 (t = 29.0) | growth rate of the distance +1.0510 over 1447 steps | steps after which the two orbits were on different sides: 0
+  h = 0.01: |x| passes 100 after step 278251 (t = 2782.5) | growth rate of the distance +1.0547 over 278250 steps | steps after which the two orbits were on different sides: 0
+  h = 0.005: stays for all 400000000 steps (t = 2000000) | growth rate of the distance +1.0548 +- 0.0000 over 400000000 steps | steps after which the two orbits were on different sides: 1
+  h = 0.002: stays for all 500000000 steps (t = 1000000) | growth rate of the distance +1.0548 +- 0.0000 over 500000000 steps | steps after which the two orbits were on different sides: 3
+  h = 0.001: stays for all 1000000000 steps (t = 1000000) | growth rate of the distance +1.0549 +- 0.0000 over 1000000000 steps | steps after which the two orbits were on different sides: 3
+Part 2: the same system, step 0.01, 200 starts within 1e-9 of the printed one, each followed for at most 100000000 steps: 200 leave (earliest after step 5876, median 370565, latest 2775948), 0 stay to the end
+Part 3: every system, growth rate of the distance by the fixed-step method against the largest real part of the eigenvalues of the linear part
+  AJP Table I   -0.5x'' - x' - x + sgn(x) | printed 0.152 | eigenvalue 0.1519 | h = 0.01: +0.1519 +- 0.0000, on different sides 0 times | h = 0.001: +0.1519 +- 0.0001, on different sides 0 times
+  AJP Table I   -0.5x'' - x' + x - sgn(x) | printed 0.601 | eigenvalue 0.6015 | h = 0.01: +0.6015 +- 0.0000, on different sides 0 times | h = 0.001: +0.6016 +- 0.0001, on different sides 0 times
+  AJP Table I   -0.7x'' - x' - x + H(x) | printed 0.085 | eigenvalue 0.0853 | h = 0.01: +0.0854 +- 0.0001, on different sides 1 times | h = 0.001: +0.0854 +- 0.0001, on different sides 0 times
+  PLA Table 1   A = 0.6, G = 1.2x - sgn(x) | printed 0.657 | eigenvalue 0.6571 | h = 0.01: +0.6571 +- 0.0000, on different sides 0 times | h = 0.001: +0.6572 +- 0.0001, on different sides 0 times
+  PLA Table 1   A = 0.6, G = -1.2x + sgn(x) | printed 0.162 | eigenvalue 0.1619 | h = 0.01: +0.1619 +- 0.0000, on different sides 0 times | h = 0.001: +0.1619 +- 0.0000, on different sides 0 times
+  text, eq. 14  A = 0.55, G = 2.84x - sgn(x) | printed 1.055 | eigenvalue 1.0547 | h = 0.01: +1.0547 (leaves after step 278251), on different sides 0 times | h = 0.001: +1.0550 +- 0.0002, on different sides 2 times
+  control       A = 0.6, G = |x| - 1 (continuous) | printed 0.036 | no single linear part | h = 0.01: +0.0365 +- 0.0003, on different sides 0 times | h = 0.001: +0.0359 +- 0.0006, on different sides 0 times
+ALL CHECKS HOLD: True

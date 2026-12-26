@@ -1,0 +1,51 @@
+Printed largest exponents against four calculations (full runs: 40000 switches after 3000, two orbits over 20000 time units, fixed-step method 400000 steps of 0.01, five times as many for the two controls)
+AJP Table I   -0.5x'' - x' - x + sgn(x) | start (0.0, 1.0, 0.0) | printed 0.152
+    largest real part of the eigenvalues of the linear part: 0.15188 (to three decimals 0.152) | tangent matrix without the jump: +0.1519
+    tangent matrix with the jump: +0.1641 +- 0.0005, -0.0000, -0.6641 | sum -0.5000 (-A = -0.50) | over 333071 time units | slowest crossing 0.0078
+    two neighbouring orbits followed exactly: +0.1643 +- 0.0015 | fixed-step method without a search for the switches: +0.1518 +- 0.0002 over 400000 steps
+    the orbit does not settle on a cycle with up to 32 switches per period
+AJP Table I   -0.5x'' - x' + x - sgn(x) | start (0.0, 1.0, 0.0) | printed 0.601
+    largest real part of the eigenvalues of the linear part: 0.60149 (to three decimals 0.601) | tangent matrix without the jump: +0.6015
+    tangent matrix with the jump: +0.0000 +- 0.0000, -0.0065, -0.4935 | sum -0.5000 (-A = -0.50) | over 158531 time units | slowest crossing 0.5427
+    two neighbouring orbits followed exactly: +0.0002 +- 0.0003 | fixed-step method without a search for the switches: +0.6014 +- 0.0001 over 400000 steps
+    the orbit settles on a cycle with 4 switches per period, period 15.853061, multipliers 1.00000, 0.90251, 0.00040
+AJP Table I   -0.7x'' - x' - x + H(x) | start (0.0, 1.0, 0.0) | printed 0.085
+    largest real part of the eigenvalues of the linear part: 0.08532 (to three decimals 0.085) | tangent matrix without the jump: +0.0853
+    tangent matrix with the jump: +0.0534 +- 0.0003, -0.0000, -0.7534 | sum -0.7000 (-A = -0.70) | over 127483 time units | slowest crossing 0.1435
+    two neighbouring orbits followed exactly: +0.0541 +- 0.0008 | fixed-step method without a search for the switches: +0.0853 +- 0.0001 over 400000 steps
+    the orbit does not settle on a cycle with up to 32 switches per period
+PLA Table 1   A = 0.6, G = 1.2x - sgn(x) | start (0.0, 1.0, 0.0) | printed 0.657
+    largest real part of the eigenvalues of the linear part: 0.65714 (to three decimals 0.657) | tangent matrix without the jump: +0.6571
+    tangent matrix with the jump: -0.0000 +- 0.0000, -0.0577, -0.5423 | sum -0.6000 (-A = -0.60) | over 162059 time units | slowest crossing 0.5346
+    two neighbouring orbits followed exactly: +0.0001 +- 0.0002 | fixed-step method without a search for the switches: +0.6571 +- 0.0001 over 400000 steps
+    the orbit settles on a cycle with 4 switches per period, period 16.205879, multipliers 1.00000, 0.39246, 0.00015
+PLA Table 1   A = 0.6, G = -1.2x + sgn(x) | start (0.0, 1.0, 0.0) | printed 0.162
+    largest real part of the eigenvalues of the linear part: 0.16187 (to three decimals 0.162) | tangent matrix without the jump: +0.1619
+    tangent matrix with the jump: +0.1902 +- 0.0002, +0.0000, -0.7902 | sum -0.6000 (-A = -0.60) | over 355652 time units | slowest crossing 0.0035
+    two neighbouring orbits followed exactly: +0.1930 +- 0.0015 | fixed-step method without a search for the switches: +0.1618 +- 0.0002 over 400000 steps
+    the orbit does not settle on a cycle with up to 32 switches per period
+text, eq. 14  A = 0.55, G = 2.84x - sgn(x) | start (0.03, -0.33, -0.3) | printed 1.055
+    largest real part of the eigenvalues of the linear part: 1.05474 (to three decimals 1.055) | tangent matrix without the jump: +1.0547
+    tangent matrix with the jump: +0.0000 +- 0.0000, -0.0826, -0.4674 | sum -0.5500 (-A = -0.55) | over 152989 time units | slowest crossing 0.3607
+    two neighbouring orbits followed exactly: +0.0001 +- 0.0002 | fixed-step method without a search for the switches: +1.0547 over 258250 steps (its orbit leaves at step 278251)
+    the orbit settles on a cycle with 2 switches per period, period 7.649467, multipliers 1.00000, 0.53171, 0.02800
+control       A = 0.6, G = |x| - 1 (continuous) | start (0.0, 0.0, 0.0) | printed 0.036
+    tangent matrix with the jump: +0.0362 +- 0.0008, -0.0000, -0.6362 | sum -0.6000 (-A = -0.60) | over 158376 time units | slowest crossing 0.0624
+    two neighbouring orbits followed exactly: +0.0404 +- 0.0017 | fixed-step method without a search for the switches: +0.0384 +- 0.0022 over 2000000 steps
+    the orbit does not settle on a cycle with up to 32 switches per period
+control       A = 0.6, G = 1 - 6 max(x, 0) (continuous) | start (0.0, 1.0, 0.0) | printed 0.093
+    tangent matrix with the jump: +0.0922 +- 0.0004, -0.0000, -0.6922 | sum -0.6000 (-A = -0.60) | over 129653 time units | slowest crossing 0.0098
+    two neighbouring orbits followed exactly: +0.0921 +- 0.0011 | fixed-step method without a search for the switches: +0.0937 +- 0.0011 over 2000000 steps
+    the orbit does not settle on a cycle with up to 32 switches per period
+
+summary: printed | eigenvalue | with the jump | two exact orbits | fixed step, no search
+  AJP Table I   -0.5x'' - x' - x + sgn(x)              0.152 | 0.15188 | +0.1641 | +0.1643 | +0.1518 | no cycle found
+  AJP Table I   -0.5x'' - x' + x - sgn(x)              0.601 | 0.60149 | +0.0000 | +0.0002 | +0.6014 | cycle (4 switches)
+  AJP Table I   -0.7x'' - x' - x + H(x)                0.085 | 0.08532 | +0.0534 | +0.0541 | +0.0853 | no cycle found
+  PLA Table 1   A = 0.6, G = 1.2x - sgn(x)             0.657 | 0.65714 | -0.0000 | +0.0001 | +0.6571 | cycle (4 switches)
+  PLA Table 1   A = 0.6, G = -1.2x + sgn(x)            0.162 | 0.16187 | +0.1902 | +0.1930 | +0.1618 | no cycle found
+  text, eq. 14  A = 0.55, G = 2.84x - sgn(x)           1.055 | 1.05474 | +0.0000 | +0.0001 | +1.0547 | cycle (2 switches)
+  control       A = 0.6, G = |x| - 1 (continuous)      0.036 |    -    | +0.0362 | +0.0404 | +0.0384 | no cycle found
+  control       A = 0.6, G = 1 - 6 max(x, 0) (continuous) 0.093 |    -    | +0.0922 | +0.0921 | +0.0937 | no cycle found
+asked for: rows 2, 4 and 6 settle on a closed orbit with 4, 4 and 2 switches per period, one multiplier 1 and the others below 1, largest rate zero within 0.001 | the other rows do not close; in rows 1, 3 and 5 both exact rates differ from the printed value by more than 0.008 and five standard errors | the two exact rates agree within 0.004 or four times the sum of their standard errors | the rates add up to -A within 0.001 | switched rows: the eigenvalue rounds to the printed value, the tangent matrix without the jump gives it within 0.002 and the fixed-step method within 0.02 over at least 50000 steps | controls: the rate with the jump within 0.004 of the printed value, the fixed-step method within 0.006 or three standard errors
+ALL CHECKS HOLD: True

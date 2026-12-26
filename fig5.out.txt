@@ -1,0 +1,17 @@
+C3 = 1/60 uF (Eq. 9 exactly): 1.0000 x''' + 0.5000 x'' + x' = x - sgn(x)
+    closed orbit with 4 flips of the comparator per period; period 15.853061 R C1 = 1.5853 ms; frequency 630.8 Hz
+    multipliers 1.00000, 0.90251, 0.00040 (a small disturbance shrinks by the second number in each period: to 1/e in 9.7 periods = 15.5 ms)
+    times between flips: 0.2552, 0.4950, 0.2311, 0.6040 ms
+    speed of x at the flips: 8.55, 5.43, 8.32, 5.44 mV per microsecond
+    largest voltages on the orbit: |x| 1.201 V, |y| 0.946 V, |z| 6.553 V; fastest change of z: 0.1113 V per microsecond
+    the edge: r = 0.601491, u at the flips -1.5345, +0.8517, -1.5928, +0.9739, runs away beyond 1.6625: room 0.0697 (4.2%)
+    the three circuit equations stepped directly (79265 steps, 4 flips): back at the start after one period to within 4.0e-13 V
+C3 = 0.017 uF (as printed): 1.0200 x''' + 0.5100 x'' + x' = x - sgn(x)
+    closed orbit with 4 flips of the comparator per period; period 16.086887 R C1 = 1.6087 ms; frequency 621.6 Hz
+    multipliers 1.00000, 0.72077, 0.00045 (a small disturbance shrinks by the second number in each period: to 1/e in 3.1 periods = 4.9 ms)
+    times between flips: 0.2634, 0.4829, 0.2333, 0.6291 ms
+    speed of x at the flips: 8.55, 5.54, 8.32, 5.52 mV per microsecond
+    largest voltages on the orbit: |x| 1.210 V, |y| 0.944 V, |z| 6.475 V; fastest change of z: 0.1091 V per microsecond
+    the edge: r = 0.598554, u at the flips -1.5001, +0.8422, -1.5771, +0.9895, runs away beyond 1.6379: room 0.0608 (3.7%)
+    the three circuit equations stepped directly (80434 steps, 4 flips): back at the start after one period to within 2.2e-13 V
+ALL CHECKS HOLD: True

@@ -1,0 +1,36 @@
+x''' + 0.55 x'' + x' = 2.84 x - sgn(x), start (0.03, -0.33, -0.3) read as (x, x', x'')
+1. eigenvalues of the linear part (the same on both sides): 1.054744459+0.000000000i, -0.802372229+1.431360937i, -0.802372229-1.431360937i
+   first switch at t = 0.08730073; after 600 switches: period 7.649466519763; upward crossing (x', x'') = (0.36065734, 0.33635276), downward (-0.36065734, -0.33635276); change over the last period 8.9e-16; smallest crossing speed on the way 0.35774497
+   distance of the crossing speed from its final value after 10, 20, 40, 80 switches: 2.5e-04, 1.1e-05, 1.9e-08, 6.8e-14
+   on the cycle x runs between -0.3960 and 0.3960 and x' between -0.4007 and 0.4007 (rest points at x = -0.3521 and 0.3521)
+2. multipliers of the cycle over one period, with the jumps: 1.00000000, 0.53171061, 0.02800000 | logarithm over the period: -0.000000, -0.082575, -0.467425
+   determinant 1.4887898372e-02 | exp(-A T) = 1.4887898371e-02 | half periods 3.8247332599, 3.8247332599
+   the same product without the jumps: 3191.4557, 0.0022, 0.0022 | logarithm over the period: +1.054744, -0.802372, -0.802372
+3. growth rates along the orbit, tangent matrix with the jumps:    +0.000000, -0.082575, -0.467425 | sum -0.550000
+                                tangent matrix without the jumps: +1.054744, -0.802374, -0.802370 | sum -0.550000
+   largest rate from two neighbouring orbits followed exactly (no tangent matrix): +0.00077 +- 0.00091 over 4000 time units
+   largest rate from the fixed-step method that does not look for the switches (step 0.01, 200000 steps): +1.0547
+   printed: 1.055 | largest eigenvalue of the linear part: 1.054744
+4. sum of the rates with the jumps -0.550000 | -A = -0.55 | sum of the printed values -0.600 | 2 + 1.055/1.655 = 2.637 (printed dimension 2.637) | with -A - 1.055 = -1.605 in place of -1.655: 2.657
+   if A were 0.6 (the value of the tables), the three printed values would add up to -A, but the largest eigenvalue of the linear part would be 1.0448
+5. in the journal's scaling, x''' + 0.55 x'' + x' = 2.84 [x - sgn(x)]: start multiplied by 2.84: the same switching times: True, crossing speeds 2.84 times as large: True | start not multiplied: escape after 2 switches
+6. return map of the section x = 0 by differences (no jump formula): the crossing point comes back to itself within 3.6e-15; multipliers step 1e-05: 0.53170590, 0.02800274 | step 1e-06: 0.53171055, 0.02800003 | step 1e-07: 0.53171061, 0.02799999 | from the jump formula: 0.53171061, 0.02800000
+7. symmetric closed orbits with two switches from the closed form alone: 2 half periods below 40 solve the equation
+   H = 3.8247332599: (x', x'') = (+0.36065734, +0.33635276) | x stays positive between the switches: True | multipliers over the period 1.000000, 0.531711, 0.028000
+   H = 4.3540319502: (x', x'') = (+0.35011339, +0.36724120) | x stays positive between the switches: True | multipliers over the period 7.835374, 1.000000, 0.001061
+8. at A = 0.55 a symmetric closed orbit with two switches that attracts exists from B = 2.81198 (at 2.81198 it repels) up to B = 2.88566 (at 2.88566 the equation of item 7 has no solution; still attracting at 2.88566: True)
+   the printed B = 2.84 lies 1.0% above the lower end and 1.6% below the upper end; largest eigenvalue of the linear part at the two ends: 1.0496 and 1.0630
+   every B from 0.02 to 3.20 in steps of 0.02: a symmetric closed orbit with two switches attracts in 3 ranges of B: from 0.02 or less (the smallest value tried) to 0.62612; from 2.43511 to 2.44032; from 2.81198 to 2.88566
+9. a neighbour: x''' + 0.55 x'' + x' = 2.7 x - sgn(x) from (0.0, 0.388, 0.319): growth rates with the jump +0.0940 +- 0.0004, +0.0000, -0.6440 (sum -0.5500) | two neighbouring orbits +0.0942 +- 0.0013 | largest eigenvalue of its linear part 1.0288
+10. below the lower end of item 8, followed from next to the symmetric orbit (crossing speed raised by a thousandth), which repels there:
+    B = 2.8: symmetric orbit with half period 3.7541 | closed orbit with 2 switches, period 7.554796, lopsided: it and its mirror image attract
+    B = 2.79: symmetric orbit with half period 3.7400 | closed orbit with 2 switches, period 7.563005, lopsided: it and its mirror image attract
+    B = 2.77: symmetric orbit with half period 3.7146 | closed orbit with 2 switches, period 7.579526, lopsided: it and its mirror image attract
+    B = 2.75: symmetric orbit with half period 3.6920 | closed orbit with 2 switches, period 7.596183, lopsided: it and its mirror image attract
+    B = 2.74: symmetric orbit with half period 3.6816 | closed orbit with 4 switches, period 15.189522, lopsided: it and its mirror image attract
+    B = 2.73: symmetric orbit with half period 3.6716 | closed orbit with 8 switches, period 30.366820, lopsided: it and its mirror image attract
+    B = 2.72: symmetric orbit with half period 3.6621 | no closed orbit with up to 32 switches within 12000 switches; largest growth rate with the jump +0.0479 +- 0.0003
+    B = 2.7: symmetric orbit with half period 3.6443 | no closed orbit with up to 32 switches within 12000 switches; largest growth rate with the jump +0.0936 +- 0.0006
+    B = 2.68: symmetric orbit with half period 3.6278 | no closed orbit with up to 32 switches within 12000 switches; largest growth rate with the jump +0.0897 +- 0.0014
+    B = 2.65: symmetric orbit with half period 3.6051 | the orbit runs away after 21 switches
+ALL CHECKS HOLD: True
