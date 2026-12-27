@@ -1,0 +1,9 @@
+C1 x 0.955, C2 x 1.045, C3 x 1: 400 starts with |x|, |x'|, |x''| below 0.01 (seed 20261227 and 1), each followed for at most 300 flips: 4 run away
+    start 140 = (-0.00322170, +0.00691148, +0.00150826): escape after 7 flips, last flip at t = 17.5
+    start 303 = (+0.00030337, -0.00345087, -0.00182844): escape after 8 flips, last flip at t = 17.8
+    start 322 = (-0.00002960, -0.00999372, +0.00040134): escape after 7 flips, last flip at t = 17.5
+    start 343 = (-0.00301611, +0.00548341, -0.00539554): escape after 7 flips, last flip at t = 17.5
+C1 x 0.96, C2 x 1.04, C3 x 1: 400 starts with |x|, |x'|, |x''| below 0.01 (seed 20261227 and 1), each followed for at most 300 flips: 0 run away
+parts as printed: 400 starts with |x|, |x'|, |x''| below 0.01 (seed 20261227 and 1), each followed for at most 300 flips: 0 run away
+run time 1941 s
+counts of starts that run away, in this order: [4, 0, 0]
